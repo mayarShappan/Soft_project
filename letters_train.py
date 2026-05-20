@@ -1,7 +1,3 @@
-# .\env\Scripts\activate 
-# python 1_extract_and_train.py
-
-
 # ─────────────────────────────────────────
 #  LIBRARIES
 # ─────────────────────────────────────────
